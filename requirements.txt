@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+openpyxl
+pandas-datareader
+requests
+yfinance
+streamlit
+plotly
+fpdf2

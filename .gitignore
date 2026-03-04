@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Outputs
+data/processed/*
+reports/*
+
+# Keep folders
+!data/processed/.gitkeep
+!reports/.gitkeep
